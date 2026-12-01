@@ -71,4 +71,4 @@ GitHub Actions runs both on every push (`.github/workflows/ci.yml`).
 ./gradebot project-1 --dir="." --run="python3 main.py"
 ```
 
-The rubric output is saved as `gradebot_screenshot.png`.
+The rubric output is saved as `GradeBot_screenshot.png`.
