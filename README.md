@@ -1,6 +1,6 @@
 # Persistent Key-Value Store — CSCE 4350 Project 1
 
-**Student:** Emilio Arellano · **EUID:** _your EUID here_
+**Student:** Emilio Arellano · **EUID:** era0109
 
 A command-line key-value database in Python. Commands come in on STDIN and
 results go to STDOUT. Every write is appended to `data.db` and fsync'd right
